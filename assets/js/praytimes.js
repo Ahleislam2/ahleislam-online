@@ -87,7 +87,21 @@
     { name: 'Gujranwala', lat: 32.15, lng: 74.18 },
     { name: 'Bahawalpur', lat: 29.39, lng: 71.69 },
     { name: 'Hyderabad', lat: 25.38, lng: 68.37 },
-    { name: 'Sukkur', lat: 27.71, lng: 68.85 }
+    { name: 'Sukkur', lat: 27.71, lng: 68.85 },
+    { name: 'Abbottabad', lat: 34.16, lng: 73.22 },
+    { name: 'Larkana', lat: 27.56, lng: 68.21 },
+    { name: 'Jhelum', lat: 32.94, lng: 73.73 },
+    { name: 'Mardan', lat: 34.20, lng: 72.03 },
+    { name: 'Mingora', lat: 34.77, lng: 72.36 },
+    { name: 'Gujrat', lat: 32.57, lng: 74.08 },
+    { name: 'Okara', lat: 30.81, lng: 73.45 },
+    { name: 'Wah Cantt', lat: 33.77, lng: 72.75 },
+    { name: 'Dera Ghazi Khan', lat: 30.03, lng: 70.64 },
+    { name: 'Mirpur', lat: 33.15, lng: 73.73 },
+    { name: 'Muzaffarabad', lat: 34.36, lng: 73.47 },
+    { name: 'Chiniot', lat: 31.72, lng: 72.98 },
+    { name: 'Kasur', lat: 31.12, lng: 74.45 },
+    { name: 'Rahim Yar Khan', lat: 28.42, lng: 70.30 }
   ];
 
   return { getTimes: getTimes, formatTime: formatTime, CITIES: CITIES };
