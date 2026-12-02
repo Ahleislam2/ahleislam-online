@@ -109,6 +109,7 @@ footer{background:#1E1E1E;color:#fff;text-align:center;padding:14px 20px;font-si
 .ttable td{border:1px solid #E5E5E5;padding:8px;text-align:center}
 .ttable tr.today-row td{background:#FFE8D6;font-weight:700}
 .ttable tr.today-row td:first-child{color:#B34700}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
 .faq-item{margin:0 0 14px}
 .faq-item h3{margin:0 0 4px;font-size:17px}
 .faq-item p{margin:0;line-height:1.6;color:#333}
@@ -169,10 +170,10 @@ footer .copy{color:#bbb;margin-top:8px}
 <div class="today-card">
 <h2 class="sec-h" id="month-title">Monthly Timetable — Chiniot</h2>
 <p class="note">Poore mahine ke namaz auqaat — har din ka Fajr, Sunrise, Dhuhr, Asr, Maghrib aur Isha. Aaj ki tareekh orange rang me hai. Auqaat isi page par Chiniot ke coordinates (31.72, 72.98) se hisaab kiye jate hain.</p>
-<table class="ttable">
+<div class="table-scroll"><table class="ttable">
 <thead><tr><th>Date</th><th>Fajr</th><th>Sunrise</th><th>Dhuhr</th><th>Asr</th><th>Maghrib</th><th>Isha</th></tr></thead>
 <tbody id="month-body"></tbody>
-</table>
+</table></div>
 </div>
 
 <div class="today-card">
