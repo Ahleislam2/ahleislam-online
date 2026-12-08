@@ -164,7 +164,8 @@ footer .copy{color:#bbb;margin-top:8px}
 <div class="today-card">
 <h2 class="sec-h">Today's Namaz Timings — Rawalpindi</h2>
 <p class="note" style="margin:0 0 12px">Ahl-e-Sunnat (Hanafi) — Karachi method 18°/18°. Masjid ke auqaat se 1–3 minute ka farq ho sakta hai. <span class="asr-badge">Asr: Hanafi</span></p>
-<div class="times" id="times"></div>
+<!-- Static timings for Tue 8 Dec 2026 (crawler fallback); live JS updates on load. -->
+<div class="times" id="times"><div class="time-box"><b>Fajr</b><span>5:31 AM</span></div><div class="time-box"><b>Sunrise</b><span>6:59 AM</span></div><div class="time-box"><b>Dhuhr</b><span>11:59 AM</span></div><div class="time-box"><b>Asr</b><span>3:22 PM</span></div><div class="time-box"><b>Maghrib</b><span>4:59 PM</span></div><div class="time-box"><b>Isha</b><span>6:28 PM</span></div></div>
 </div>
 
 <div class="today-card">
@@ -172,8 +173,42 @@ footer .copy{color:#bbb;margin-top:8px}
 <p class="note">Poore mahine ke namaz auqaat — har din ka Fajr, Sunrise, Dhuhr, Asr, Maghrib aur Isha. Aaj ki tareekh orange rang me hai. Auqaat isi page par Rawalpindi ke coordinates (33.6, 73.04) se hisaab kiye jate hain.</p>
 <div class="table-scroll"><table class="ttable">
 <thead><tr><th>Date</th><th>Fajr</th><th>Sunrise</th><th>Dhuhr</th><th>Asr</th><th>Maghrib</th><th>Isha</th></tr></thead>
-<tbody id="month-body"></tbody>
+<tbody id="month-body"><tr><td>Tue 1 Dec</td><td>5:26 AM</td><td>6:54 AM</td><td>11:57 AM</td><td>3:22 PM</td><td>5:00 PM</td><td>6:28 PM</td></tr><tr><td>Wed 2 Dec</td><td>5:26 AM</td><td>6:54 AM</td><td>11:57 AM</td><td>3:22 PM</td><td>5:00 PM</td><td>6:28 PM</td></tr><tr><td>Thu 3 Dec</td><td>5:27 AM</td><td>6:55 AM</td><td>11:57 AM</td><td>3:22 PM</td><td>4:59 PM</td><td>6:28 PM</td></tr><tr><td>Fri 4 Dec</td><td>5:28 AM</td><td>6:56 AM</td><td>11:58 AM</td><td>3:22 PM</td><td>4:59 PM</td><td>6:28 PM</td></tr><tr><td>Sat 5 Dec</td><td>5:29 AM</td><td>6:57 AM</td><td>11:58 AM</td><td>3:22 PM</td><td>4:59 PM</td><td>6:28 PM</td></tr><tr><td>Sun 6 Dec</td><td>5:29 AM</td><td>6:58 AM</td><td>11:59 AM</td><td>3:22 PM</td><td>4:59 PM</td><td>6:28 PM</td></tr><tr><td>Mon 7 Dec</td><td>5:30 AM</td><td>6:59 AM</td><td>11:59 AM</td><td>3:22 PM</td><td>4:59 PM</td><td>6:28 PM</td></tr><tr class="today-row"><td>Tue 8 Dec</td><td>5:31 AM</td><td>6:59 AM</td><td>11:59 AM</td><td>3:22 PM</td><td>4:59 PM</td><td>6:28 PM</td></tr><tr><td>Wed 9 Dec</td><td>5:31 AM</td><td>7:00 AM</td><td>12:00 PM</td><td>3:22 PM</td><td>5:00 PM</td><td>6:28 PM</td></tr><tr><td>Thu 10 Dec</td><td>5:32 AM</td><td>7:01 AM</td><td>12:00 PM</td><td>3:22 PM</td><td>5:00 PM</td><td>6:28 PM</td></tr><tr><td>Fri 11 Dec</td><td>5:33 AM</td><td>7:02 AM</td><td>12:01 PM</td><td>3:22 PM</td><td>5:00 PM</td><td>6:29 PM</td></tr><tr><td>Sat 12 Dec</td><td>5:33 AM</td><td>7:02 AM</td><td>12:01 PM</td><td>3:22 PM</td><td>5:00 PM</td><td>6:29 PM</td></tr><tr><td>Sun 13 Dec</td><td>5:34 AM</td><td>7:03 AM</td><td>12:02 PM</td><td>3:22 PM</td><td>5:00 PM</td><td>6:29 PM</td></tr><tr><td>Mon 14 Dec</td><td>5:35 AM</td><td>7:04 AM</td><td>12:02 PM</td><td>3:23 PM</td><td>5:01 PM</td><td>6:30 PM</td></tr><tr><td>Tue 15 Dec</td><td>5:35 AM</td><td>7:04 AM</td><td>12:03 PM</td><td>3:23 PM</td><td>5:01 PM</td><td>6:30 PM</td></tr><tr><td>Wed 16 Dec</td><td>5:36 AM</td><td>7:05 AM</td><td>12:03 PM</td><td>3:23 PM</td><td>5:01 PM</td><td>6:30 PM</td></tr><tr><td>Thu 17 Dec</td><td>5:37 AM</td><td>7:06 AM</td><td>12:04 PM</td><td>3:24 PM</td><td>5:01 PM</td><td>6:31 PM</td></tr><tr><td>Fri 18 Dec</td><td>5:37 AM</td><td>7:06 AM</td><td>12:04 PM</td><td>3:24 PM</td><td>5:02 PM</td><td>6:31 PM</td></tr><tr><td>Sat 19 Dec</td><td>5:38 AM</td><td>7:07 AM</td><td>12:05 PM</td><td>3:24 PM</td><td>5:02 PM</td><td>6:31 PM</td></tr><tr><td>Sun 20 Dec</td><td>5:38 AM</td><td>7:07 AM</td><td>12:05 PM</td><td>3:25 PM</td><td>5:03 PM</td><td>6:32 PM</td></tr><tr><td>Mon 21 Dec</td><td>5:39 AM</td><td>7:08 AM</td><td>12:06 PM</td><td>3:25 PM</td><td>5:03 PM</td><td>6:32 PM</td></tr><tr><td>Tue 22 Dec</td><td>5:39 AM</td><td>7:08 AM</td><td>12:06 PM</td><td>3:26 PM</td><td>5:04 PM</td><td>6:33 PM</td></tr><tr><td>Wed 23 Dec</td><td>5:40 AM</td><td>7:09 AM</td><td>12:07 PM</td><td>3:26 PM</td><td>5:04 PM</td><td>6:33 PM</td></tr><tr><td>Thu 24 Dec</td><td>5:40 AM</td><td>7:09 AM</td><td>12:07 PM</td><td>3:27 PM</td><td>5:05 PM</td><td>6:34 PM</td></tr><tr><td>Fri 25 Dec</td><td>5:41 AM</td><td>7:10 AM</td><td>12:08 PM</td><td>3:27 PM</td><td>5:05 PM</td><td>6:34 PM</td></tr><tr><td>Sat 26 Dec</td><td>5:41 AM</td><td>7:10 AM</td><td>12:08 PM</td><td>3:28 PM</td><td>5:06 PM</td><td>6:35 PM</td></tr><tr><td>Sun 27 Dec</td><td>5:42 AM</td><td>7:11 AM</td><td>12:09 PM</td><td>3:29 PM</td><td>5:06 PM</td><td>6:35 PM</td></tr><tr><td>Mon 28 Dec</td><td>5:42 AM</td><td>7:11 AM</td><td>12:09 PM</td><td>3:29 PM</td><td>5:07 PM</td><td>6:36 PM</td></tr><tr><td>Tue 29 Dec</td><td>5:42 AM</td><td>7:11 AM</td><td>12:10 PM</td><td>3:30 PM</td><td>5:08 PM</td><td>6:37 PM</td></tr><tr><td>Wed 30 Dec</td><td>5:43 AM</td><td>7:12 AM</td><td>12:10 PM</td><td>3:31 PM</td><td>5:08 PM</td><td>6:37 PM</td></tr><tr><td>Thu 31 Dec</td><td>5:43 AM</td><td>7:12 AM</td><td>12:10 PM</td><td>3:31 PM</td><td>5:09 PM</td><td>6:38 PM</td></tr></tbody>
 </table></div>
+</div>
+
+
+<div class="today-card">
+<h2 class="sec-h">Agle 7 Din — Rawalpindi</h2>
+<p class="note">Aane wale 7 din ke namaz auqaat — Rawalpindi ke coordinates se hisaab kiye gaye. Page khulte hi ye table aaj ki tareekh se khud update ho jata hai.</p>
+<div class="table-scroll"><table class="ttable">
+<thead><tr><th>Date</th><th>Fajr</th><th>Sunrise</th><th>Dhuhr</th><th>Asr</th><th>Maghrib</th><th>Isha</th></tr></thead>
+<tbody id="week7-body"><tr><td>Wed 9 Dec</td><td>5:31 AM</td><td>7:00 AM</td><td>12:00 PM</td><td>3:22 PM</td><td>5:00 PM</td><td>6:28 PM</td></tr><tr><td>Thu 10 Dec</td><td>5:32 AM</td><td>7:01 AM</td><td>12:00 PM</td><td>3:22 PM</td><td>5:00 PM</td><td>6:28 PM</td></tr><tr><td>Fri 11 Dec</td><td>5:33 AM</td><td>7:02 AM</td><td>12:01 PM</td><td>3:22 PM</td><td>5:00 PM</td><td>6:29 PM</td></tr><tr><td>Sat 12 Dec</td><td>5:33 AM</td><td>7:02 AM</td><td>12:01 PM</td><td>3:22 PM</td><td>5:00 PM</td><td>6:29 PM</td></tr><tr><td>Sun 13 Dec</td><td>5:34 AM</td><td>7:03 AM</td><td>12:02 PM</td><td>3:22 PM</td><td>5:00 PM</td><td>6:29 PM</td></tr><tr><td>Mon 14 Dec</td><td>5:35 AM</td><td>7:04 AM</td><td>12:02 PM</td><td>3:23 PM</td><td>5:01 PM</td><td>6:30 PM</td></tr><tr><td>Tue 15 Dec</td><td>5:35 AM</td><td>7:04 AM</td><td>12:03 PM</td><td>3:23 PM</td><td>5:01 PM</td><td>6:30 PM</td></tr></tbody>
+</table></div>
+</div>
+
+<div class="today-card">
+<h2 class="sec-h">Namaz Start &amp; End Times — Rawalpindi</h2>
+<p class="note">Har namaz kis waqt shuru hoti hai aur kab tak parhi ja sakti hai — us ke baad namaz qaza ho jati hai. Auqaat aaj (Tuesday, 8 December 2026) ke hain; page khulte hi aaj ki tareekh se update ho jate hain.</p>
+<div class="table-scroll"><table class="ttable">
+<thead><tr><th>Namaz</th><th>Starts</th><th>Ends (Last Time)</th><th>Note</th></tr></thead>
+<tbody id="qaza-body"><tr><td>Fajr</td><td>5:31 AM</td><td>6:59 AM</td><td>Sunrise tak</td></tr><tr><td>Dhuhr</td><td>11:59 AM</td><td>3:22 PM</td><td></td></tr><tr><td>Asr</td><td>3:22 PM</td><td>4:59 PM</td><td>Aakhri waqt se pehle parh lein</td></tr><tr><td>Maghrib</td><td>4:59 PM</td><td>6:28 PM</td><td></td></tr><tr><td>Isha</td><td>6:28 PM</td><td>5:31 AM (kal Fajr)</td><td>Behtar aadhi raat se pehle</td></tr></tbody>
+</table></div>
+<p class="note">Isha behtar hai aadhi raat (<span id="midnight-time">11:15 PM</span>) se pehle parh li jaye. <span id="day-length-line">Aaj din ki lambai: 10 ghante 0 minute (sunrise 6:59 AM – sunset 4:59 PM).</span></p>
+</div>
+
+<div class="today-card">
+<h2 class="sec-h">Jumu'ah, Qibla &amp; Makrooh Auqaat — Rawalpindi</h2>
+<p style="line-height:1.7"><b>Jumu'ah (Friday):</b> <span id="jumuah-line">Agla Jumu'ah — Friday, 11 December 2026, Dhuhr ke waqt (12:01 PM) par hoga. Jumu'ah Dhuhr ki jagah parha jata hai.</span> Khutba aur jamaat ka waqt har masjid ka apna hota hai — apni masjid se confirm karein.</p>
+<p style="line-height:1.7"><b>Qibla direction:</b> <span id="qibla-line">Rawalpindi se Qibla 256° (WSW) ki taraf hai — Makkah se taqreeban 3,525 km door.</span></p>
+<p style="line-height:1.7"><b>Makrooh auqaat (aaj, taqreeban):</b></p>
+<ul id="makrooh-list" style="line-height:1.8;margin:0"><li>Tulu-e-Aftab (sunrise): 6:59 AM – 7:19 AM</li><li>Zawal (Dhuhr se pehle): 11:49 AM – 11:59 AM</li><li>Ghurub-e-Aftab se pehle: 4:39 PM – 4:59 PM</li></ul>
+<p class="note">Makrooh auqaat taqreeban hain; ihtiyat ke liye apni masjid ke timetable se confirm karein. In auqaat me namaz parhna makrooh hai.</p>
+</div>
+
+<div class="today-card">
+<h2 class="sec-h">Ramadan 2027 — Rawalpindi</h2>
+<p style="line-height:1.7">Ramadan 2027 ka pehla roza <b>8 February 2027 (Saudi Arabia)</b> aur Pakistan me <b>9 February 2027</b> mutawaqqa hai (chand dekhne par). Isi page ke auqaat Ramadan me Sehri aur Iftar ke liye istemal honge — Sehri Fajr par khatam, Iftar Maghrib par. Poori tayyari aur fazilat ke liye: <a href="/blog/ramadan-2027/">Ramadan 2027 — Pehla Roza, Fazilat &amp; Tayyari →</a></p>
 </div>
 
 <div class="today-card">
@@ -192,11 +227,22 @@ footer .copy{color:#bbb;margin-top:8px}
 <p>Har masjid apne hisaab se ihtiyat ke chand minute jodti ya ghata deti hai, aur method/rounding bhi mukhtalif ho sakti hai. 1–3 minute ka farq aam baat hai.</p></div>
 <div class="faq-item"><h3>Hijri date 1 din aage-peeche kyun ho sakti hai?</h3>
 <p>Is page ki Hijri tareekh tabular (hisaabi) hai. Pakistan me elan-shuda tareekh Ruet-e-Hilal Committee ke chand dekhne par hoti hai, jo 1 din aage-peeche ho sakti hai.</p></div>
+<div class="faq-item"><h3>Rawalpindi me Fajr ka waqt kab khatam hota hai?</h3>
+<p>Sunrise par — aaj sunrise 6:59 AM hai. Fajr sunrise se pehle parhni chahiye; us ke baad namaz qaza ho jati hai.</p></div>
+<div class="faq-item"><h3>Rawalpindi me Isha kab tak parh sakte hain?</h3>
+<p>Isha Fajr tak parhi ja sakti hai, lekin behtar hai aadhi raat (11:15 PM) se pehle parh li jaye.</p></div>
+<div class="faq-item"><h3>Rawalpindi me Jumu'ah kis waqt hota hai?</h3>
+<p>Jumu'ah Dhuhr ki jagah, Dhuhr ke waqt par hota hai — aaj Dhuhr 11:59 AM hai. Khutba aur jamaat ka waqt har masjid ka apna hota hai.</p></div>
+<div class="faq-item"><h3>Rawalpindi se Qibla kis taraf hai?</h3>
+<p>256° (WSW) ki taraf — Makkah se taqreeban 3,525 km door.</p></div>
+<div class="faq-item"><h3>Makrooh auqaat kya hain?</h3>
+<p>Tulu-e-aftab, zawal aur ghurub se pehle ke chand minute — upar "Jumu'ah, Qibla &amp; Makrooh Auqaat" wale hisse me aaj ki list dekhein. In auqaat me namaz parhna makrooh hai.</p></div>
 </div>
 
 <div class="today-card">
 <h2 class="sec-h">Other Cities — Namaz Timings</h2>
 <p class="note">Pakistan ke dusre shehron ke namaz auqaat:</p>
+<p class="note">Nazdeek tareen sheher: <a href="/namaz-timings/islamabad/">Islamabad</a> — auqaat taqreeban aik jaise hote hain.</p>
 <div class="city-chips"><a href="/namaz-timings/lahore/">Lahore</a><a href="/namaz-timings/karachi/">Karachi</a><a href="/namaz-timings/islamabad/">Islamabad</a><a href="/namaz-timings/rawalpindi/" class="current">Rawalpindi</a><a href="/namaz-timings/faisalabad/">Faisalabad</a><a href="/namaz-timings/multan/">Multan</a><a href="/namaz-timings/peshawar/">Peshawar</a><a href="/namaz-timings/quetta/">Quetta</a><a href="/namaz-timings/sialkot/">Sialkot</a><a href="/namaz-timings/hyderabad/">Hyderabad</a><a href="/namaz-timings/gujranwala/">Gujranwala</a><a href="/namaz-timings/bahawalpur/">Bahawalpur</a><a href="/namaz-timings/sargodha/">Sargodha</a><a href="/namaz-timings/sukkur/">Sukkur</a><a href="/namaz-timings/jhang/">Jhang</a><a href="/namaz-timings/sahiwal/">Sahiwal</a><a href="/namaz-timings/toba-tek-singh/">Toba Tek Singh</a><a href="/namaz-timings/gojra/">Gojra</a><a href="/namaz-timings/samundri/">Samundri</a><a href="/namaz-timings/abbottabad/">Abbottabad</a><a href="/namaz-timings/larkana/">Larkana</a><a href="/namaz-timings/jhelum/">Jhelum</a><a href="/namaz-timings/mardan/">Mardan</a><a href="/namaz-timings/mingora/">Mingora</a><a href="/namaz-timings/gujrat/">Gujrat</a><a href="/namaz-timings/okara/">Okara</a><a href="/namaz-timings/wah-cantt/">Wah Cantt</a><a href="/namaz-timings/dera-ghazi-khan/">Dera Ghazi Khan</a><a href="/namaz-timings/mirpur/">Mirpur</a><a href="/namaz-timings/muzaffarabad/">Muzaffarabad</a><a href="/namaz-timings/chiniot/">Chiniot</a><a href="/namaz-timings/kasur/">Kasur</a><a href="/namaz-timings/rahim-yar-khan/">Rahim Yar Khan</a></div>
 <p style="margin-top:14px"><a class="btn-orange" href="/today/">Aaj ki Timetable — All Cities →</a> &nbsp; <a class="btn-teal" href="/namaz-timings/">All Namaz Timings Pages →</a></p>
 </div>
@@ -319,6 +365,27 @@ footer .copy{color:#bbb;margin-top:8px}
     }
     tb.innerHTML = rows;
   }
+
+  /* ---- Step 1 (Dec 2026): live refresh for the new sections ---- */
+  function fmtMin(m){ m=((Math.round(m)%1440)+1440)%1440; var h=Math.floor(m/60), mm=m%60, ap=h>=12?'PM':'AM'; h=h%12; if(h===0)h=12; return h+':'+('0'+mm).slice(-2)+' '+ap; }
+  var WINDS=['N','NNE','NE','ENE','E','ESE','SE','SSE','S','SSW','SW','WSW','W','WNW','NW','NNW'];
+  function qiblaDeg(lat,lng){ var la1=lat*Math.PI/180, lo1=lng*Math.PI/180, la2=21.4225*Math.PI/180, lo2=39.8262*Math.PI/180, dl=lo2-lo1; var y=Math.sin(dl), x=Math.cos(la1)*Math.tan(la2)-Math.sin(la1)*Math.cos(dl); return (Math.atan2(y,x)*180/Math.PI+360)%360; }
+  function makkahKm(lat,lng){ var p1=lat*Math.PI/180, p2=21.4225*Math.PI/180, dp=(21.4225-lat)*Math.PI/180, dl=(39.8262-lng)*Math.PI/180; var a=Math.sin(dp/2)*Math.sin(dp/2)+Math.cos(p1)*Math.cos(p2)*Math.sin(dl/2)*Math.sin(dl/2); return Math.round(2*6371*Math.asin(Math.sqrt(a))); }
+  var tmw = dayTimes(new Date(now.getFullYear(), now.getMonth(), now.getDate()+1));
+  var w7 = document.getElementById('week7-body');
+  if (w7) { var r7=''; for (var i=1;i<=7;i++){ var dd=new Date(now.getFullYear(), now.getMonth(), now.getDate()+i); var t7=dayTimes(dd); r7+='<tr><td>'+DAY_S[dd.getDay()]+' '+dd.getDate()+' '+MON_S[dd.getMonth()]+'</td><td>'+PrayCalc.formatTime(t7.fajr)+'</td><td>'+PrayCalc.formatTime(t7.sunrise)+'</td><td>'+PrayCalc.formatTime(t7.dhuhr)+'</td><td>'+PrayCalc.formatTime(t7.asr)+'</td><td>'+PrayCalc.formatTime(t7.maghrib)+'</td><td>'+PrayCalc.formatTime(t7.isha)+'</td></tr>'; } w7.innerHTML=r7; }
+  var qzb = document.getElementById('qaza-body');
+  if (qzb) { qzb.innerHTML = '<tr><td>Fajr</td><td>'+PrayCalc.formatTime(tt.fajr)+'</td><td>'+PrayCalc.formatTime(tt.sunrise)+'</td><td>Sunrise tak</td></tr>' + '<tr><td>Dhuhr</td><td>'+PrayCalc.formatTime(tt.dhuhr)+'</td><td>'+PrayCalc.formatTime(tt.asr)+'</td><td></td></tr>' + '<tr><td>Asr</td><td>'+PrayCalc.formatTime(tt.asr)+'</td><td>'+PrayCalc.formatTime(tt.maghrib)+'</td><td>Aakhri waqt se pehle parh lein</td></tr>' + '<tr><td>Maghrib</td><td>'+PrayCalc.formatTime(tt.maghrib)+'</td><td>'+PrayCalc.formatTime(tt.isha)+'</td><td></td></tr>' + '<tr><td>Isha</td><td>'+PrayCalc.formatTime(tt.isha)+'</td><td>'+PrayCalc.formatTime(tmw.fajr)+' (kal Fajr)</td><td>Behtar aadhi raat se pehle</td></tr>'; }
+  var mid = document.getElementById('midnight-time');
+  if (mid) mid.textContent = fmtMin((toMin(tt.maghrib)+toMin(tmw.fajr)+1440)/2);
+  var dlEl = document.getElementById('day-length-line');
+  if (dlEl) { var dm = toMin(tt.maghrib)-toMin(tt.sunrise); dlEl.textContent = 'Aaj din ki lambai: '+Math.floor(dm/60)+' ghante '+(dm%60)+' minute (sunrise '+PrayCalc.formatTime(tt.sunrise)+' – sunset '+PrayCalc.formatTime(tt.maghrib)+').'; }
+  var jl = document.getElementById('jumuah-line');
+  if (jl) { var fd = new Date(now.getFullYear(), now.getMonth(), now.getDate()); var add = (5 - fd.getDay() + 7) % 7; var ft; if (add === 0) { ft = dayTimes(fd); jl.textContent = 'Aaj Jumu\'ah hai — Dhuhr ke waqt (' + PrayCalc.formatTime(ft.dhuhr) + ') par hoga. Jumu\'ah Dhuhr ki jagah parha jata hai.'; } else { fd.setDate(fd.getDate()+add); ft = dayTimes(fd); jl.textContent = 'Agla Jumu\'ah — ' + DAYS[fd.getDay()] + ', ' + fd.getDate() + ' ' + MONTHS[fd.getMonth()] + ' ' + fd.getFullYear() + ', Dhuhr ke waqt (' + PrayCalc.formatTime(ft.dhuhr) + ') par hoga. Jumu\'ah Dhuhr ki jagah parha jata hai.'; } }
+  var ql = document.getElementById('qibla-line');
+  if (ql) { var qd = qiblaDeg(CITY.lat, CITY.lng); ql.textContent = CITY.name + ' se Qibla ' + (Math.round(qd*10)/10) + '° (' + WINDS[Math.round(qd/22.5)%16] + ') ki taraf hai — Makkah se taqreeban ' + makkahKm(CITY.lat, CITY.lng).toLocaleString('en-US') + ' km door.'; }
+  var ml = document.getElementById('makrooh-list');
+  if (ml) { ml.innerHTML = '<li>Tulu-e-Aftab (sunrise): ' + PrayCalc.formatTime(tt.sunrise) + ' – ' + fmtMin(toMin(tt.sunrise)+20) + '</li>' + '<li>Zawal (Dhuhr se pehle): ' + fmtMin(toMin(tt.dhuhr)-10) + ' – ' + PrayCalc.formatTime(tt.dhuhr) + '</li>' + '<li>Ghurub-e-Aftab se pehle: ' + fmtMin(toMin(tt.maghrib)-20) + ' – ' + PrayCalc.formatTime(tt.maghrib) + '</li>'; }
 })();
 </script>
 </body>
