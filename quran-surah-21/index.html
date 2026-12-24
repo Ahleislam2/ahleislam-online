@@ -354,5 +354,5 @@ function playAyah(g,btn){if(cardAu&&cardBtn===btn){cardAu.pause();cardAu=null;ca
 if(au){au.addEventListener('ended',function(){if(!RECITERS[qari].surah&&plIdx<AYAAT-1){loadPl(plIdx+1);au.play();}else{setStatus('');}});au.addEventListener('play',function(){stopCard();});}
 document.getElementById('selQari').addEventListener('change',function(){setQari(this.value);});
 </script>
-</body>
+<script src="/assets/js/loader.js"></script></body>
 </html>
